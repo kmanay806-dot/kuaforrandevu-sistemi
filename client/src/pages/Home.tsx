@@ -46,11 +46,11 @@ export default function Home() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-12 items-center">
           <div>
             <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-4 md:mb-6 leading-tight">
-              Kuaför Randevu Yönetimi
-              <span className="bg-gradient-to-r from-blue-400 to-blue-600 bg-clip-text text-transparent"> Basit ve Hızlı</span>
+              Kuaför Salonları İçin
+	              <span className="bg-gradient-to-r from-blue-400 to-blue-600 bg-clip-text text-transparent"> Akıllı Yönetim Sistemi</span>
             </h1>
             <p className="text-xl text-slate-300 mb-8 leading-relaxed">
-              KesKes, kuaförler için randevu, müşteri ve kasa takibini tek ekrandan yönetmeyi sağlayan profesyonel bir sistemdir. Kâğıt defter yerine dijital çözüm.
+	              KesKes, kuaför salonlarının randevu, müşteri ilişkileri ve finansal takibini tek bir platformda birleştiren, yapay zeka destekli bir yönetim çözümüdür. İşletmenizi bir üst seviyeye taşıyın.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <a href={getLoginUrl()}>
@@ -58,9 +58,11 @@ export default function Home() {
                   Başlayın <ArrowRight className="ml-2 w-4 h-4" />
                 </Button>
               </a>
-              <Button size="lg" variant="outline" className="w-full sm:w-auto border-slate-600 text-white hover:bg-slate-800">
-                Daha Fazla Bilgi
-              </Button>
+	              <a href="/pricing">
+	                <Button size="lg" variant="outline" className="w-full sm:w-auto border-slate-600 text-white hover:bg-slate-800">
+	                  Fiyatlandırma
+	                </Button>
+	              </a>
             </div>
           </div>
 
@@ -118,7 +120,7 @@ export default function Home() {
               {
                 icon: Calendar,
                 title: "Hızlı Randevu Alma",
-                description: "Müşteriler WhatsApp, Instagram veya QR kod üzerinden randevu alabilir. Kuaför sadece onaylar.",
+	                description: "Müşterileriniz için zahmetsiz randevu deneyimi. Randevular otomatik onaylanır ve kuaförün takviminde anında görünür.",
               },
               {
                 icon: DollarSign,
@@ -142,8 +144,8 @@ export default function Home() {
               },
               {
                 icon: ArrowRight,
-                title: "Ay Sonu Rapor",
-                description: "Detaylı raporları PDF olarak indirin veya WhatsApp ile paylaşın.",
+	                title: "Detaylı Finansal Raporlama",
+	                description: "Gelir, gider, komisyon ve kasa farkı raporlarını anlık takip edin. Ay sonu raporlarını PDF olarak indirin.",
               },
             ].map((feature, idx) => (
               <Card key={idx} className="bg-slate-700/50 border-slate-600 hover:border-blue-500 transition-all hover:shadow-lg hover:shadow-blue-500/10">
