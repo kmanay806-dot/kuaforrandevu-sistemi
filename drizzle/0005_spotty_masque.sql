@@ -1,0 +1,2 @@
+ALTER TABLE `appointments` MODIFY COLUMN `status` enum('pending','confirmed','completed','cancelled','no_show') NOT NULL DEFAULT 'confirmed';--> statement-breakpoint
+ALTER TABLE `staffAppointments` MODIFY COLUMN `status` enum('pending','confirmed','completed','cancelled') NOT NULL DEFAULT 'confirmed';
